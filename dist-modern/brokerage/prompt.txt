@@ -1,0 +1,36 @@
+Create a complete CRUD system for gatepass.php using PHP, MySQL, AJAX (Fetch API), SweetAlert2, and DataTables.
+
+✅ The page must have tabs: Active, Pending, Finished using Bootstrap Nav Tabs.
+
+✅ Each tab displays gatepass entries filtered by status using DataTables.
+
+✅ Add Button opens modal form with fields:
+
+Shipment
+
+Entry
+
+S/L
+
+BL
+
+STO
+
+CRO
+Status = default 'Pending'
+
+✅ Use gatepass.php to handle actions:
+
+add_gatepass
+
+update_gatepass
+
+delete_gatepass
+
+get_gatepass
+
+✅ Use SweetAlert2 for success/error/confirmation dialogs.
+
+✅ Use modals for Add and Edit, same layout style as Drivers CRUD example below.
+
+✅ Use the same design and code pattern as shown in the provided drivers.php.
